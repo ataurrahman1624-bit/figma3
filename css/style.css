@@ -1,0 +1,299 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root {
+    --primary: #b88e2f;
+    --offbrown: #fff3e3;
+    --black: #3a3a3a;
+    --offwhite: #acacac;
+    --white: #dadada;
+    --green: #0fb6ad;
+    --font-family: "Poppins", sans-serif;
+    --second-family: "Montserrat", sans-serif;
+}
+*{
+    margin: 2px 0 0 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+max-width: 1440px;
+margin: auto;
+}
+.row{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+header{
+    padding: 30px 100px;
+}
+body{
+    font-family: var(--font-family);
+}
+.end li{
+    padding-top: 30px;
+    display: block;
+    list-style: none;
+}
+header ul,li{
+    display:inline-block ;
+    list-style: none;
+    padding: 0 36px;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+
+.menu ul li:hover{
+    transition: 0.4s;
+    font-weight: 700;
+}
+footer #logo{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 24px;
+color: #000;
+}
+footer #add{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+color: #9f9f9f;
+}
+.quick img{
+    padding: 0 10px;
+    align-items: center;
+}
+.banner .container{
+    background-image: url(../photo/background1.png);
+    background-repeat: no-repeat;
+    width: 1440px;
+    height: 714px;
+}
+.banner .box{
+margin-top: 153px;
+margin-left: 50%;
+padding: 62px 44px 37px 39px;
+border-radius: 10px;
+width: 643px;
+height: 443px;
+background: var(--offbrown);
+}
+.banner .box p{
+padding-bottom: 2px;
+font-weight: 600;
+font-size: 16px;
+letter-spacing: 0.19em;
+color: #333;
+}
+.banner .box h2{
+padding-bottom: 17px;
+font-weight: 700;
+font-size: 52px;
+line-height: 125%;
+color: var(--primary);
+}
+.banner.box #para{
+padding-bottom: 46px;
+
+}
+.banner button {
+font-family: var(--font-family);
+background-color: var(--primary);
+border: none;
+width: 222px;
+height: 74px;
+font-weight: 500;
+font-size: 16px;
+color: #fff;
+transition: 0.3s;
+}
+.banner button:hover {
+font-weight: 800;
+font-size: 16px;
+background-color:var(--offwhite);
+color: var(--black);
+}
+.second{
+    padding: 0 126px 0 131px;
+}
+.second h2{
+padding-top: 56px;
+text-align: center;
+font-weight: 700;
+font-size: 32px;
+color: #333;
+}
+.second p{
+text-align: center;
+font-weight: 400;
+font-size: 20px;
+text-align: center;
+color: #666;
+padding-bottom: 62px;
+}
+.second .room a{
+font-weight: 600;
+font-size: 24px;
+text-align: center;
+color: #333;
+padding-bottom: 30px;
+transition: 0.4s;
+}
+.second .room :hover > a{
+font-weight: 800;
+font-size: 24px;
+text-align: center;
+color: #333;
+}
+.product h2{
+padding-top: 56px;
+padding-bottom: 32px;
+text-align: center;
+font-weight: 700;
+font-size: 32px;
+color: #333;
+}
+.product {
+padding: 0 150px 32px 150px;
+}
+.save {
+      background-color:lightblue;
+      padding: 0px
+      height: 10px;
+      width: 150px;
+      border-radius: 100%
+      position: relative;
+    }
+.product .our{
+    width: 285px;
+    background-color: var(--white);
+    margin-bottom: 20px;
+    position: relative;
+}
+.product .our span{
+    align-items: right;
+    margin: 10px 0 0 230px;
+    padding: 5px;
+    border-radius: 50%;
+    background: var(--green);
+    position: absolute;
+}
+.product .our h3{
+padding: 2px;
+font-weight: 600;
+font-size: 24px;
+line-height: 120%;
+color: #3a3a3a;
+}
+.product .our h4{
+padding: 2px;
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: #3a3a3a;;
+}
+.product .our p{
+padding: 2px;
+display: inline-block;
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+color: #898989;
+}
+.product .our .overlay{
+    background: rgba(0,0,0,0.6);
+    position: absolute;
+    inset:0 0 0 0;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    opacity:0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+.product .our:hover .overlay{
+    opacity:1;
+    visibility: visible;
+    cursor: pointer;
+}
+.product .our .overlay .mainbtn{
+    display: block;
+    padding: 8px 15px;
+    background: #fff;
+    color: var(--primary_color);
+    font-weight: 500;
+    margin-top: 10px;
+    text-decoration: none;
+    text-align: center;
+    width: 120px;
+    margin: auto;
+}
+.product .our .overlay .btn2{
+    display: inline-block;
+    padding: 8px 15px;
+    background: transparent;
+    color: #fff;
+    font-weight: 500;
+    margin-top: 10px;
+    text-decoration: none;
+    text-align: center;
+}
+.product button{
+margin: 0 40%;
+border-style: none ;
+border: 2px solid var(--primary);
+width: 245px;
+height: 48px;
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 16px;
+line-height: 150%;
+color: var(--primary);
+
+border-bottom:2px solid var(--offwhite) ;
+transition: 0.4s;
+}
+.product button:hover{
+border-style: none ;
+background: var(--primary);
+width: 245px;
+height: 48px;
+font-family: var(--font-family);
+font-weight: 800;
+font-size: 16px;
+line-height: 150%;
+color: var(--offbrown);
+}
+footer .two li{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+color: #000;
+}
+footer .three li{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+color: #000;
+}
+footer .four input{
+    width: 200px;
+    height: 30px;
+    padding: 5px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    border-style: none;
+    background: var(--offbrown);
+    color: var(--black);
+}
+footer .four button{
+    width: 150px;
+    height: 30px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    color: #000;
+}
